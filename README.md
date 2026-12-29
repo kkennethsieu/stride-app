@@ -1,6 +1,6 @@
-# NRC Clone
+# Stride Run Club
 
-A full-stack Nike Run Club clone. Built as a portfolio project to demonstrate end-to-end iOS development — from GPS tracking and SwiftUI to a REST API backend with Firebase Auth.
+A full-stack Stride Run Club. Built as a portfolio project to demonstrate end-to-end iOS development — from GPS tracking and SwiftUI to a REST API backend with Firebase Auth.
 
 > **iOS repo**: [stride-ios](https://github.com/kkennethsieu/stride-ios)  
 > **Backend repo**: [stride-backend](https://github.com/kkennethsieu/stride-backend)
